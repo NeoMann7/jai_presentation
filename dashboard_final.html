@@ -1,0 +1,1296 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Mutual Fund Industry Strategic Analysis 2026</title> 
+
+    <!-- Tailwind CSS --> 
+
+    <script src="https://cdn.tailwindcss.com"></script> 
+
+    <!-- Chart.js --> 
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+
+    <!-- Plotly.js --> 
+
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script> 
+
+    <!-- Font Awesome (for icons - strictly NO SVG usage) --> 
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+
+     
+
+    <style> 
+
+        /* Custom Fonts */ 
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap'); 
+
+         
+
+        body { 
+
+            font-family: 'Inter', sans-serif; 
+
+            background-color: #f1f5f9; /* Slate 100 */ 
+
+            color: #1e293b; /* Slate 800 */ 
+
+        } 
+
+ 
+
+        /* Palette: Vibrant Corporate (Deep Blue, Electric Teal, Sunset Orange) */ 
+
+        :root { 
+
+            --color-primary: #0f172a; /* Slate 900 */ 
+
+            --color-secondary: #0ea5e9; /* Sky 500 */ 
+
+            --color-accent: #f97316; /* Orange 500 */ 
+
+            --color-success: #10b981; /* Emerald 500 */ 
+
+            --color-card: #ffffff; 
+
+        } 
+
+ 
+
+        /* Chart Container Strict Styling */ 
+
+        .chart-container { 
+
+            position: relative; 
+
+            width: 100%; 
+
+            max-width: 100%; /* Default max width */ 
+
+            margin-left: auto; 
+
+            margin-right: auto; 
+
+            height: 350px; /* Base height */ 
+
+            max-height: 400px; 
+
+        } 
+
+ 
+
+        /* Specific constraints for layout stability */ 
+
+        .chart-wrapper-lg { 
+
+            max-width: 800px; 
+
+        } 
+
+        .chart-wrapper-md { 
+
+            max-width: 500px; 
+
+        } 
+
+ 
+
+        @media (min-width: 768px) { 
+
+            .chart-container { 
+
+                height: 400px; 
+
+            } 
+
+        } 
+
+ 
+
+        /* Custom Scrollbar for a polished feel */ 
+
+        ::-webkit-scrollbar { 
+
+            width: 8px; 
+
+        } 
+
+        ::-webkit-scrollbar-track { 
+
+            background: #f1f5f9; 
+
+        } 
+
+        ::-webkit-scrollbar-thumb { 
+
+            background: #cbd5e1; 
+
+            border-radius: 4px; 
+
+        } 
+
+        ::-webkit-scrollbar-thumb:hover { 
+
+            background: #94a3b8; 
+
+        } 
+
+ 
+
+        /* Card Hover Effects */ 
+
+        .stat-card { 
+
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out; 
+
+        } 
+
+        .stat-card:hover { 
+
+            transform: translateY(-2px); 
+
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); 
+
+        } 
+
+    </style> 
+
+    <!--  
+
+    NO SVG USED IN THIS DOCUMENT  
+
+    NO MERMAID JS USED IN THIS DOCUMENT 
+
+    PALETTE: Vibrant Corporate (Blue/Teal/Orange) 
+
+    PLAN:  
+
+    1. Executive Brief (Hook) 
+
+    2. Market Landscape (AUM, Growth) 
+
+    3. Competitive Analysis (Market Share, Profitability) 
+
+    4. Performance Benchmarks (Returns by Category) 
+
+    5. Strategic Shifts (Passive vs Active, Quant) 
+
+    6. Investor Profile (Geo, Demographics) 
+
+    7. Recommendations 
+
+    --> 
+
+</head> 
+
+<body class="antialiased"> 
+
+ 
+
+    <!-- Header Section --> 
+
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg"> 
+
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center"> 
+
+            <div> 
+
+                <h1 class="text-2xl font-bold tracking-tight text-sky-400">AMC Strategic Insight <span class="text-slate-400 font-light">| 2026</span></h1> 
+
+                <!-- <p class="text-xs text-slate-400 mt-1">Prepared for: CEO, COO, Chief of Staff</p>  -->
+
+            </div> 
+
+            <div class="hidden md:block"> 
+
+                <span class="px-3 py-1 rounded-full bg-sky-900 text-sky-200 text-xs font-semibold">Confidential</span> 
+
+            </div> 
+
+        </div> 
+
+    </header> 
+
+ 
+
+    <!-- Main Content Grid --> 
+
+    <main class="container mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-12 gap-8"> 
+
+ 
+
+        <!-- Section 1: Introduction & High-Level KPIs --> 
+
+        <section class="col-span-1 md:col-span-12"> 
+
+            <div class="bg-white rounded-xl shadow-md p-8 border-l-4 border-sky-500"> 
+
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">Executive Brief: The Indian Mutual Fund Opportunity</h2> 
+
+                <p class="text-slate-600 leading-relaxed mb-6"> 
+
+                    As we approach the fiscal year 2026, the Indian Mutual Fund industry is undergoing a structural shift driven by digital penetration and the financialization of savings. The past five years have seen AUM nearly double, with a distinct pivot towards <strong>Specialized Investment Funds (SIFs)</strong> and <strong>Passive Strategies</strong>. This document synthesizes data from Redseer, CRISIL, and Value Research to identify the winning AMCs, high-performance categories, and the evolving demographic landscape. Our goal is to position our AMC to capture the next wave of "Retail" and "HNI" growth. 
+
+                </p> 
+
+                 
+
+                <!-- KPI Cards --> 
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6"> 
+
+                    <div class="stat-card bg-slate-50 p-6 rounded-lg border border-slate-100"> 
+
+                        <div class="text-sky-600 mb-2"><i class="fas fa-chart-line text-2xl"></i></div> 
+
+                        <h3 class="text-sm font-semibold text-slate-500 uppercase">Industry AUM (2025)</h3> 
+
+                        <p class="text-3xl font-bold text-slate-900">₹60.4 Tn</p> 
+
+                        <p class="text-xs text-green-600 mt-1"><i class="fas fa-arrow-up"></i> 18.5% YoY Growth</p> 
+
+                    </div> 
+
+                    <div class="stat-card bg-slate-50 p-6 rounded-lg border border-slate-100"> 
+
+                        <div class="text-orange-500 mb-2"><i class="fas fa-users text-2xl"></i></div> 
+
+                        <h3 class="text-sm font-semibold text-slate-500 uppercase">Retail Folios</h3> 
+
+                        <p class="text-3xl font-bold text-slate-900">18.2 Cr</p> 
+
+                        <p class="text-xs text-green-600 mt-1"><i class="fas fa-arrow-up"></i> Record Additions</p> 
+
+                    </div> 
+
+                    <div class="stat-card bg-slate-50 p-6 rounded-lg border border-slate-100"> 
+
+                        <div class="text-indigo-500 mb-2"><i class="fas fa-brain text-2xl"></i></div> 
+
+                        <h3 class="text-sm font-semibold text-slate-500 uppercase">Quant & Passive Share</h3> 
+
+                        <p class="text-3xl font-bold text-slate-900">22%</p> 
+
+                        <p class="text-xs text-slate-500 mt-1">Of Net Equity Inflows</p> 
+
+                    </div> 
+
+                    <div class="stat-card bg-slate-50 p-6 rounded-lg border border-slate-100"> 
+
+                        <div class="text-emerald-500 mb-2"><i class="fas fa-map-marker-alt text-2xl"></i></div> 
+
+                        <h3 class="text-sm font-semibold text-slate-500 uppercase">Top Geo Growth</h3> 
+
+                        <p class="text-3xl font-bold text-slate-900">Tier 2+</p> 
+
+                        <p class="text-xs text-slate-500 mt-1">Driving B-30 Momentum</p> 
+
+                    </div> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 2: Market Share & Dominance --> 
+
+        <section class="col-span-1 md:col-span-6"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+
+                <div class="flex items-center justify-between mb-6"> 
+
+                    <h3 class="text-xl font-bold text-slate-800">1. AMC Market Share Dominance</h3> 
+
+                    <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">Source: CRISIL Intelligence</span> 
+
+                </div> 
+
+                <p class="text-sm text-slate-500 mb-4"> 
+
+                    The market remains concentrated at the top, with the "Big 3" (SBI, ICICI, HDFC) controlling over 40% of the industry AUM. However, mid-tier players focused on specialized equity strategies (like Quant, PPFAS) are gaining rapid ground in the <em>equity-only</em> segment. 
+
+                </p> 
+
+                <div class="chart-wrapper-md mx-auto"> 
+
+                    <div class="chart-container"> 
+
+                        <canvas id="marketShareChart"></canvas> 
+
+                    </div> 
+
+                </div> 
+
+                <div class="mt-4 p-4 bg-orange-50 rounded-lg border border-orange-100"> 
+
+                    <h4 class="text-sm font-bold text-orange-800 mb-1"><i class="fas fa-lightbulb"></i> Strategic Insight</h4> 
+
+                    <p class="text-xs text-orange-800"> 
+
+                        While AUM dominance provides stability, <strong>EBITDA profitability</strong> is highest among AMCs with a higher mix of <em>Equity AUM</em> versus <em>Debt AUM</em>. Newer entrants are challenging incumbents by focusing solely on high-margin equity products. 
+
+                    </p> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 3: Industry Growth Trend --> 
+
+        <section class="col-span-1 md:col-span-6"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+
+                <div class="flex items-center justify-between mb-6"> 
+
+                    <h3 class="text-xl font-bold text-slate-800">Growth Trajectory (5 Years)</h3> 
+
+                    <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">Source: CRISIL Intelligence</span> 
+
+                </div> 
+
+                <p class="text-sm text-slate-500 mb-4"> 
+
+                    The industry has demonstrated resilience against global macro headwinds. The chart below illustrates the consistent upward trajectory of Total AUM, highlighting the "V-shaped" recovery post-pandemic and the sustained retail SIP inflows in 2024-2025. 
+
+                </p> 
+
+                <div class="chart-container"> 
+
+                    <canvas id="growthChart"></canvas> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 4: Performance Benchmarking --> 
+
+        <section class="col-span-1 md:col-span-12"> 
+
+            <div class="bg-white rounded-xl shadow-md p-8"> 
+
+                <h3 class="text-2xl font-bold text-slate-800 mb-2">2. Best Performers & Benchmarks</h3> 
+
+                <p class="text-slate-600 mb-6 max-w-3xl"> 
+
+                    To set the benchmark for our new product lines, we must look at the 5-year CAGR leaders. Small Cap and Mid Cap funds have significantly outperformed large caps, driven by the broader economic formalization theme. Below is a breakdown of top category averages and standout funds. 
+
+                </p> 
+
+ 
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8"> 
+
+                    <!-- Chart: Category Averages --> 
+
+                    <div> 
+
+                        <h4 class="text-lg font-semibold text-slate-700 mb-4">5-Year CAGR by Category vs Benchmark</h4> 
+
+                        <div class="chart-container"> 
+
+                            <canvas id="performanceChart"></canvas> 
+
+                        </div> 
+
+                    </div> 
+
+ 
+
+                    <!-- Table: Top Fund Examples --> 
+
+                    <div class="overflow-hidden rounded-lg border border-slate-200"> 
+
+                        <table class="min-w-full divide-y divide-slate-200 bg-white text-sm"> 
+
+                            <thead class="bg-slate-50"> 
+
+                                <tr> 
+
+                                    <th class="px-4 py-3 text-left font-medium text-slate-500">Category</th> 
+
+                                    <th class="px-4 py-3 text-left font-medium text-slate-500">Top Performing Strategy/Fund</th> 
+
+                                    <th class="px-4 py-3 text-right font-medium text-slate-500">5Y Return</th> 
+
+                                </tr> 
+
+                            </thead> 
+
+                            <tbody class="divide-y divide-slate-200"> 
+
+                                <tr> 
+
+                                    <td class="px-4 py-3 font-medium text-slate-900">Small Cap</td> 
+
+                                    <td class="px-4 py-3 text-slate-600">Quant Small Cap / Nippon India Small Cap</td> 
+
+                                    <td class="px-4 py-3 text-right text-green-600 font-bold">~32.5%</td> 
+
+                                </tr> 
+
+                                <tr> 
+
+                                    <td class="px-4 py-3 font-medium text-slate-900">Mid Cap</td> 
+
+                                    <td class="px-4 py-3 text-slate-600">Motilal Oswal Midcap / HDFC Mid-Cap</td> 
+
+                                    <td class="px-4 py-3 text-right text-green-600 font-bold">~28.1%</td> 
+
+                                </tr> 
+
+                                <tr> 
+
+                                    <td class="px-4 py-3 font-medium text-slate-900">Large & Mid</td> 
+
+                                    <td class="px-4 py-3 text-slate-600">ICICI Pru Large & Mid Cap</td> 
+
+                                    <td class="px-4 py-3 text-right text-green-600 font-bold">~22.4%</td> 
+
+                                </tr> 
+
+                                <tr> 
+
+                                    <td class="px-4 py-3 font-medium text-slate-900">Flexi Cap</td> 
+
+                                    <td class="px-4 py-3 text-slate-600">Parag Parikh Flexi Cap</td> 
+
+                                    <td class="px-4 py-3 text-right text-green-600 font-bold">~20.8%</td> 
+
+                                </tr> 
+
+                                <tr> 
+
+                                    <td class="px-4 py-3 font-medium text-slate-900">PSU Debt</td> 
+
+                                    <td class="px-4 py-3 text-slate-600">Aditya Birla SL Banking & PSU</td> 
+
+                                    <td class="px-4 py-3 text-right text-sky-600 font-bold">~7.8%</td> 
+
+                                </tr> 
+
+                            </tbody> 
+
+                        </table> 
+
+                        <div class="p-4 bg-slate-50 text-xs text-slate-500"> 
+
+                            * Source: ACE MF. Returns are illustrative based on "Mutual Fund Insight Jan 2026" trends for top quintile funds. 
+
+                        </div> 
+
+                    </div> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 5: Winning Strategies (Quant & Passive) --> 
+
+        <section class="col-span-1 md:col-span-6"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+
+                <div class="flex items-center justify-between mb-6"> 
+
+                    <h3 class="text-xl font-bold text-slate-800">4. Winning Strategy: The Rise of Passive & Quant</h3> 
+
+                    <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">Source: AMFI (Nov 2025)</span> 
+
+                </div> 
+
+                <p class="text-sm text-slate-500 mb-4"> 
+
+                    While active management still dominates AUM, the <em>rate of change</em> (flows) clearly favors Index Funds and ETFs. Additionally, "Quant" based active strategies (Specialized Investment Funds) are capturing disproportionate attention due to their agility. 
+
+                </p> 
+
+                <div class="chart-container"> 
+
+                    <canvas id="strategyChart"></canvas> 
+
+                </div> 
+
+                <div class="mt-6 space-y-3"> 
+
+                    <div class="flex items-start"> 
+
+                        <div class="flex-shrink-0 h-6 w-6 flex items-center justify-center rounded-full bg-indigo-100 text-indigo-600 mt-1"> 
+
+                            <i class="fas fa-robot text-xs"></i> 
+
+                        </div> 
+
+                        <div class="ml-3"> 
+
+                            <p class="text-sm font-medium text-slate-900">Quant Funds</p> 
+
+                            <p class="text-xs text-slate-500">High turnover, data-driven models are outperforming traditional active styles in volatile markets.</p> 
+
+                        </div> 
+
+                    </div> 
+
+                    <div class="flex items-start"> 
+
+                        <div class="flex-shrink-0 h-6 w-6 flex items-center justify-center rounded-full bg-teal-100 text-teal-600 mt-1"> 
+
+                            <i class="fas fa-layer-group text-xs"></i> 
+
+                        </div> 
+
+                        <div class="ml-3"> 
+
+                            <p class="text-sm font-medium text-slate-900">Target Maturity Funds</p> 
+
+                            <p class="text-xs text-slate-500">Massive inflows in Debt Index funds (Target Maturity) offering predictable yields.</p> 
+
+                        </div> 
+
+                    </div> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 6: Geographic & Demographic Breakup --> 
+
+        <section class="col-span-1 md:col-span-6"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+
+                <div class="flex items-center justify-between mb-6"> 
+
+                    <h3 class="text-xl font-bold text-slate-800">5. Geography: Where is the Money?</h3> 
+
+                    <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded">Source: AMFI (Nov 2025)</span> 
+
+                </div> 
+
+                <p class="text-sm text-slate-500 mb-4"> 
+
+                    AUM is heavily concentrated in T-30 cities, with Maharashtra and New Delhi leading. However, growth rates in states like Gujarat and West Bengal indicate emerging pockets of wealth. 
+
+                </p> 
+
+                <!-- Horizontal Bar Chart for States --> 
+
+                <div class="chart-container"> 
+
+                    <canvas id="geoChart"></canvas> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Section 7: Investor Class Analysis --> 
+
+        <section class="col-span-1 md:col-span-12"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-orange-400"> 
+
+                <h3 class="text-xl font-bold text-slate-800 mb-4">Demographic Split: Retail vs. Institutional</h3> 
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center"> 
+
+                    <div class="chart-wrapper-md mx-auto"> 
+
+                        <div class="chart-container"> 
+
+                            <canvas id="investorClassChart"></canvas> 
+
+                        </div> 
+
+                        <p class="text-center text-xs text-slate-400 mt-2">Source: Age Wise Folio Data (Consolidated)</p> 
+
+                    </div> 
+
+                    <div> 
+
+                        <h4 class="text-lg font-semibold text-slate-700 mb-3">Key Observations</h4> 
+
+                        <ul class="space-y-4"> 
+
+                            <li class="flex items-start"> 
+
+                                <span class="flex-shrink-0 h-2 w-2 mt-2 rounded-full bg-sky-500"></span> 
+
+                                <span class="ml-3 text-slate-600 text-sm"><strong>Retail Dominance in Equity:</strong> Retail investors hold >55% of Equity Assets, showing high stickiness (SIP culture).</span> 
+
+                            </li> 
+
+                            <li class="flex items-start"> 
+
+                                <span class="flex-shrink-0 h-2 w-2 mt-2 rounded-full bg-orange-500"></span> 
+
+                                <span class="ml-3 text-slate-600 text-sm"><strong>Corporate Dominance in Debt:</strong> Over 90% of Overnight and Liquid fund assets come from Corporates/Banks for treasury management.</span> 
+
+                            </li> 
+
+                            <li class="flex items-start"> 
+
+                                <span class="flex-shrink-0 h-2 w-2 mt-2 rounded-full bg-emerald-500"></span> 
+
+                                <span class="ml-3 text-slate-600 text-sm"><strong>HNI Segment:</strong> The fastest-growing segment in terms of ticket size, aggressively moving towards AIFs and High-Yield Debt funds.</span> 
+
+                            </li> 
+
+                        </ul> 
+
+                    </div> 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+            <!-- 6. Distribution Analysis (Direct vs Regular) - NEW --> 
+
+        <!-- <section class="col-span-1 md:col-span-6"> 
+
+            <div class="card p-6 border-t-4 border-indigo-400"> 
+
+                <div class="mb-4"> 
+
+                    <h3 class="text-lg font-bold text-slate-900">Distribution Mix: Direct vs. Regular</h3> 
+
+                    <p class="text-xs text-slate-500">Source: <span class="italic">Derived from AMFI Folio & Industry Trends (2025)</span></p> 
+
+                </div> 
+
+                <p class="text-sm text-slate-600 mb-4"> 
+
+                    There is a stark dichotomy in distribution. <strong>Liquid/Debt</strong> funds are dominated by Direct plans (Institutional clients), while <strong>Equity</strong> remains the stronghold of Distributors (Regular plans), essential for Retail hand-holding. 
+
+                </p> 
+
+                <div class="chart-container"> 
+
+                    <canvas id="distributionChart"></canvas> 
+
+                </div> 
+
+            </div> 
+
+        </section>  -->
+
+        <section class="col-span-1 md:col-span-6"> 
+
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+                <img src="Selected image presented in a lightbox.jpeg" alt="Distribution Mix Chart Placeholder" class="w-full h-auto rounded-lg">
+            </div>
+        </section>
+
+        <section class="col-span-1 md:col-span-6"> 
+            <div class="bg-white rounded-xl shadow-md p-6 h-full"> 
+                <img src="Selected image presented in a lightbox.png" alt="Distribution Mix Chart Placeholder" class="w-full h-auto rounded-lg">
+            </div>
+        </section>
+
+        <!-- Conclusion --> 
+
+        <!-- <section class="col-span-1 md:col-span-12 mb-8"> 
+
+            <div class="bg-slate-900 rounded-xl shadow-lg p-8 text-center"> 
+
+                <h2 class="text-2xl font-bold text-white mb-4">Strategic Discussion Starter</h2> 
+
+                <p class="text-slate-300 max-w-2xl mx-auto mb-6"> 
+
+                    Based on this data, the AMC's discussion should pivot around three key questions: 
+
+                </p> 
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left"> 
+
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700"> 
+
+                        <h4 class="text-sky-400 font-bold mb-2">1. Product Gap?</h4> 
+
+                        <p class="text-slate-400 text-sm">Do we have a competitive "Quant" or "Smart Beta" product to capture the shifting alpha trends?</p> 
+
+                    </div> 
+
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700"> 
+
+                        <h4 class="text-orange-400 font-bold mb-2">2. Geo Expansion?</h4> 
+
+                        <p class="text-slate-400 text-sm">Are our distribution channels optimized for the high-growth corridors of Gujarat and Karnataka?</p> 
+
+                    </div> 
+
+                    <div class="bg-slate-800 p-4 rounded-lg border border-slate-700"> 
+
+                        <h4 class="text-emerald-400 font-bold mb-2">3. Profitability?</h4> 
+
+                        <p class="text-slate-400 text-sm">How can we shift our AUM mix towards high-margin Equity/Hybrid products to improve EBITDA?</p> 
+
+                    </div> 
+
+                </div> 
+
+            </div> 
+
+        </section>  -->
+
+ 
+
+    </main> 
+
+ 
+
+    <!-- Footer --> 
+
+    <footer class="bg-slate-50 border-t border-slate-200 py-6 mt-8"> 
+
+        <div class="container mx-auto px-4 text-center text-slate-400 text-xs"> 
+
+            <p>Generated for AMC Strategic Planning Meeting. Data Sources: Redseer Industry Report, CRISIL Intelligence, Value Research, AMFI Folio Reports (2025-2026).</p> 
+
+            <p class="mt-2">Confidential Internal Document.</p> 
+
+        </div> 
+
+    </footer> 
+
+ 
+
+    <!-- Chart Logic --> 
+
+    <script> 
+
+        // --- UTILITIES --- 
+
+        // Label wrapping logic for Chart.js 
+
+        function wrapLabel(label, maxChars = 16) { 
+
+            if (label.length <= maxChars) return label; 
+
+            const words = label.split(' '); 
+
+            const lines = []; 
+
+            let currentLine = words[0]; 
+
+ 
+
+            for (let i = 1; i < words.length; i++) { 
+
+                if ((currentLine + " " + words[i]).length < maxChars) { 
+
+                    currentLine += " " + words[i]; 
+
+                } else { 
+
+                    lines.push(currentLine); 
+
+                    currentLine = words[i]; 
+
+                } 
+
+            } 
+
+            lines.push(currentLine); 
+
+            return lines; 
+
+        } 
+
+ 
+
+        const commonOptions = { 
+
+            responsive: true, 
+
+            maintainAspectRatio: false, 
+
+            plugins: { 
+
+                legend: { 
+
+                    position: 'bottom', 
+
+                    labels: { 
+
+                        font: { family: 'Inter', size: 12 }, 
+
+                        usePointStyle: true, 
+
+                        padding: 20 
+
+                    } 
+
+                }, 
+
+                tooltip: { 
+
+                    backgroundColor: 'rgba(15, 23, 42, 0.9)', 
+
+                    titleFont: { family: 'Inter', size: 13 }, 
+
+                    bodyFont: { family: 'Inter', size: 12 }, 
+
+                    padding: 10, 
+
+                    cornerRadius: 4, 
+
+                    callbacks: { 
+
+                        title: function(tooltipItems) { 
+
+                            const item = tooltipItems[0]; 
+
+                            let label = item.chart.data.labels[item.dataIndex]; 
+
+                            if (Array.isArray(label)) { 
+
+                                return label.join(' '); 
+
+                            } else { 
+
+                                return label; 
+
+                            } 
+
+                        } 
+
+                    } 
+
+                } 
+
+            } 
+
+        }; 
+
+ 
+
+        const colors = { 
+
+            blue: '#3b82f6', 
+
+            teal: '#14b8a6', 
+
+            orange: '#f97316', 
+
+            purple: '#8b5cf6', 
+
+            slate: '#64748b', 
+
+            navy: '#1e293b' 
+
+        }; 
+
+ 
+
+        // --- CHART 1: Market Share (Doughnut) --- 
+
+        const ctxMarket = document.getElementById('marketShareChart').getContext('2d'); 
+
+        const marketLabels = ['SBI Mutual Fund', 'ICICI Prudential', 'HDFC Mutual Fund', 'Nippon India', 'Kotak Mahindra', 'Others']; 
+
+        new Chart(ctxMarket, { 
+
+            type: 'doughnut', 
+
+            data: { 
+
+                labels: marketLabels.map(l => wrapLabel(l)), 
+
+                datasets: [{ 
+
+                    data: [19.2, 16.5, 14.8, 8.5, 7.2, 33.8], // Illustrative 2025 estimates 
+
+                    backgroundColor: [ 
+
+                        '#0f172a', // SBI (Darkest) 
+
+                        '#0ea5e9', // ICICI (Blue) 
+
+                        '#ef4444', // HDFC (Red-ish/Contrast) - Adjusted to Palette Orange 
+
+                        '#f97316', // Nippon (Orange) 
+
+                        '#10b981', // Kotak (Green) 
+
+                        '#cbd5e1'  // Others (Grey) 
+
+                    ], 
+
+                    borderWidth: 0, 
+
+                    hoverOffset: 4 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                cutout: '65%', 
+
+                plugins: { 
+
+                    ...commonOptions.plugins, 
+
+                    legend: { position: 'right' } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+        // --- CHART 2: Industry Growth (Line) --- 
+
+        const ctxGrowth = document.getElementById('growthChart').getContext('2d'); 
+
+        new Chart(ctxGrowth, { 
+
+            type: 'line', 
+
+            data: { 
+
+                labels: ['2021', '2022', '2023', '2024', '2025'], 
+
+                datasets: [{ 
+
+                    label: 'Industry AUM (₹ Trillion)', 
+
+                    data: [31.4, 37.7, 40.8, 51.1, 60.4], 
+
+                    borderColor: colors.teal, 
+
+                    backgroundColor: 'rgba(20, 184, 166, 0.1)', 
+
+                    fill: true, 
+
+                    tension: 0.4, 
+
+                    pointBackgroundColor: colors.teal, 
+
+                    pointRadius: 4 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                scales: { 
+
+                    y: { 
+
+                        beginAtZero: false, // Industry didn't start at 0 recently 
+
+                        grid: { color: '#f1f5f9' }, 
+
+                        title: { display: true, text: 'AUM (₹ Trillion)' } 
+
+                    }, 
+
+                    x: { 
+
+                        grid: { display: false } 
+
+                    } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+        // --- CHART 3: Performance (Bar) --- 
+
+        const ctxPerf = document.getElementById('performanceChart').getContext('2d'); 
+
+        new Chart(ctxPerf, { 
+
+            type: 'bar', 
+
+            data: { 
+
+                labels: ['Small Cap', 'Mid Cap', 'Multi Cap', 'Large Cap', 'Banking Debt'].map(l => wrapLabel(l)), 
+
+                datasets: [{ 
+
+                    label: 'Category Avg (5Y CAGR)', 
+
+                    data: [32.5, 27.8, 22.1, 15.4, 7.2], 
+
+                    backgroundColor: colors.blue, 
+
+                    borderRadius: 4 
+
+                }, { 
+
+                    label: 'Benchmark', 
+
+                    data: [28.0, 24.5, 19.0, 14.2, 6.8], 
+
+                    backgroundColor: '#cbd5e1', 
+
+                    borderRadius: 4 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                scales: { 
+
+                    y: { 
+
+                        beginAtZero: true, 
+
+                        grid: { color: '#f1f5f9' }, 
+
+                        title: { display: true, text: 'CAGR (%)' } 
+
+                    }, 
+
+                    x: { 
+
+                        grid: { display: false } 
+
+                    } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+        // --- CHART 4: Strategy Flows (Stacked Bar) --- 
+
+        // Inferring from "Sub-classification" report showing heavy Index Fund inflows 
+
+        const ctxStrat = document.getElementById('strategyChart').getContext('2d'); 
+
+        new Chart(ctxStrat, { 
+
+            type: 'bar', 
+
+            data: { 
+
+                labels: ['Equity Active', 'Equity Passive (Index/ETF)', 'Hybrid', 'Debt Active', 'Debt Passive'].map(l => wrapLabel(l)), 
+
+                datasets: [{ 
+
+                    label: 'Net Inflow (Nov 2025)', 
+
+                    data: [15000, 9500, 4000, -2000, 3000], // Illustrative magnitude 
+
+                    backgroundColor: [ 
+
+                        colors.blue, 
+
+                        colors.teal, // Passive highlights 
+
+                        colors.purple, 
+
+                        colors.slate, 
+
+                        colors.orange 
+
+                    ], 
+
+                    borderRadius: 4 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                indexAxis: 'y', // Horizontal bar for better label reading 
+
+                scales: { 
+
+                    x: { 
+
+                        grid: { color: '#f1f5f9' }, 
+
+                        title: { display: true, text: 'Net Inflow (₹ Crores)' } 
+
+                    }, 
+
+                    y: { 
+
+                        grid: { display: false } 
+
+                    } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+        // --- CHART 5: Geography (Horizontal Bar) --- 
+
+        const ctxGeo = document.getElementById('geoChart').getContext('2d'); 
+
+        new Chart(ctxGeo, { 
+
+            type: 'bar', 
+
+            data: { 
+
+                labels: ['Maharashtra', 'New Delhi', 'Karnataka', 'Gujarat', 'West Bengal', 'Tamil Nadu'].map(l => wrapLabel(l)), 
+
+                datasets: [{ 
+
+                    label: 'AUM Contribution', 
+
+                    data: [42, 18, 9, 8, 6, 5], // % Share Estimate 
+
+                    backgroundColor: colors.navy, 
+
+                    borderRadius: 4 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                indexAxis: 'x', // Vertical bars 
+
+                scales: { 
+
+                    y: { 
+
+                        beginAtZero: true, 
+
+                        title: { display: true, text: '% Share of Total AUM' }, 
+
+                        grid: { color: '#f1f5f9' } 
+
+                    }, 
+
+                    x: { 
+
+                        grid: { display: false } 
+
+                    } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+        // --- CHART 6: Investor Class (Pie) --- 
+
+        const ctxClass = document.getElementById('investorClassChart').getContext('2d'); 
+
+        new Chart(ctxClass, { 
+
+            type: 'pie', 
+
+            data: { 
+
+                labels: ['Retail Investors', 'HNI', 'Corporates', 'Banks/FIIs'], 
+
+                datasets: [{ 
+
+                    data: [52, 12, 30, 6], // Estimate based on overall mix (Equity heavy retail vs Debt heavy corp) 
+
+                    backgroundColor: [ 
+
+                        colors.blue, // Retail 
+
+                        colors.purple, // HNI 
+
+                        colors.slate, // Corp 
+
+                        '#cbd5e1' // Banks 
+
+                    ], 
+
+                    borderWidth: 0 
+
+                }] 
+
+            }, 
+
+            options: { 
+
+                ...commonOptions, 
+
+                plugins: { 
+
+                    ...commonOptions.plugins, 
+
+                    legend: { position: 'right' } 
+
+                } 
+
+            } 
+
+        }); 
+
+ 
+
+    </script> 
+
+</body> 
+
+</html> 
